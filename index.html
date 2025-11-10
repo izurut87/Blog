@@ -1,0 +1,68 @@
+<!DOCTYPE html> <!-- declara el tipo de documento (HTML5) -->
+<html lang="en"> <!-- abre raíz del del documento y especifica el idioma (español) -->
+
+<head> <!-- abre la sección head (define características generales del documento y es invisible para el usuario) -->
+    <meta charset="UTF-8"> <!-- define la codificación de caracteres como UTF-8 (acepta caracteres especiales en español) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- hace que la página sea responsive -->
+    <title>Creación del primer blog</title> <!-- título del documento que aparece en la pestaña del navegador y resultados de búsqueda -->
+    <link rel="stylesheet" href="style.css" /> <!-- enlazado del archivo css -->
+</head> <!-- cierra la sección head -->
+
+<body> <!-- abre la sección body -->
+    
+    <header> <!-- abre la sección header (cabecera del documento) -->
+        
+        <h1 id="titulo"> <!-- abre la cabecera 1 (el atributo identificador "titulo" es la propiedad de la etiqueta <h1>) -->
+            <p> Fundamentos para la creación de un primer blog</p> <!-- párrafo con descripción breve del contenido del blog -->
+        </h1> <!-- cierra la cabecera 1 -->
+
+        <h3> <!-- abre la cabecera 3 (del 1 a 6 se definen la importancia jerárquica a través del tamaño de la fuente) -->
+            <p> Un blog es un sitio web donde se publican periódicamente contenidos estrucurados en entradas y ordenados cronológicamente.</p>
+        </h3> <!-- cierra la cabecera 3 -->
+
+    </header> <!-- cierra la sección header -->
+
+    <hr> <!-- inserta una línea horizontal (sirve para separar apartados) -->
+    <main> <!-- abre la sección main (parte central del documento) -->
+
+        <article class="post"> <!-- abre la entrada 1 (con atributo de clase "post")-->
+            <h2>Estructurar el blog con html:</h2>
+            <img src="img/html5_image.png" width="200"/> <!-- inserta imagen con anchura (y, proporcioanlmente, la altura) concretada en píxeles -->
+            <p>El leguaje html sirve para la creación del esqueleto que define la estructura del blog.</p>
+            <a target= "_blank" href="https://es.wikipedia.org/wiki/HTML">Ir a wikipedia</a> <!-- (=anchor) hipervínculo a web (href=...) que se abre en una pestaña nueva (_blank) -->
+            <p><em>Publicado el 8 de noviembre de 2025</em></p> <!-- <em> enfatiza el texto mostrándolo en cursiva -->
+            <br> <!-- inserta un salto de línea -->
+        </article> <!-- cierra la entrada 1 -->
+
+        <article class="post"> <!-- abre la entrada 2 -->
+            <h2>Decorar el blog con css:</h2>
+            <img src="img/css_image.png" width="200"/>
+            <p>El lenguaje css sirve para dar color y forma a las secciones y contenidos del blog.</p>
+            <a target="_blank" href="https://en.wikipedia.org/wiki/CSS">Ir a wikipedia</a>
+            <p><em>Publicado el 9 de noviembre de 2025</em></p>
+            <br>
+        </article> <!-- cierra la entrada 2 -->
+
+        <article class="post"> <!-- abre la entrada 3 -->
+            <h2>Dinamizar el blog con JavaScript:</h2>
+            <img src="img/javascript_image.png" width="150"/>
+            <p>El lenguaje JavaScript sirve para dar movimiento al blog.</p>
+            <a target="_blank" href="https://es.wikipedia.org/wiki/JavaScript">Ir a wikipedia</a>
+            <p><em>Publicado el 10 de noviembre de 2025</em></p>
+            <br>
+        </article> <!-- cierra la entrada 3 -->
+
+    </main> <!-- cierra la sección main -->
+
+    <hr>
+    <footer> <!-- abre la sección pie de página -->
+        <a href="#titulo">Inicio</a> <!-- hipervículo al inicio del documento -->
+        <a href="mailto:izurut@hotmail.com">Contáctame</a>
+        <br>
+        <p>© 2025 Creación del primer blog. Todos los derechos reservados.</p>
+    </footer> <!-- cierra la sección pie de página -->
+
+    <script src="script.js"></script> <!-- enlazado del archivo javascript -->
+
+</body> <!-- cierra la sección body -->
+</html> <!-- cierra la raíz del documento html -->

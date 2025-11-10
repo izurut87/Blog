@@ -1,0 +1,50 @@
+body {
+    background-image: url("img/fondo.png"); /*pone un .png como fondo de todo el body*/
+    background-size: cover; /*hace que el fondo se adapte automáticamente a las dimensiones de la ventana*/
+}
+
+#titulo { /*referencia al identificador "titulo"*/
+    color:blue; /*color de la fuente*/
+    font-family: Arial, Helvetica, sans-serif; /*tipo de fuente (aparecen varias por si alguna no es posible cargarla*/
+    border-style: solid; /*forma del cuadro*/
+    border-color: black; /*color del cuadro*/
+    border-radius: 5px; /*redondea las esquinas del cuadro*/
+    border-width: 5px; /*anchura del cuadro*/
+    margin: 30px 30px 30px 30px; /*agrega espacio fuera del cuadro (top,right,down,left)*/
+    padding: 10px 10px; /*agrega espacio dentro del cuadro (vertical,horizontal)*/
+}
+
+h3 { /*referencia a h3*/
+    color:chocolate;
+}
+
+h2 { /*referencia a h2*/
+    color:blue;
+    text-align: left; /*alineación del texto (es left por defecto)*/
+    text-decoration: underline; /*añade subrayado*/
+    text-shadow: 6px 6px 6px purple; /*sombreado (desplazamiento a la derecha, abajo, difuminado y color*/
+}
+
+article p { /*referencia a las etiquetas <p> dentro de las etiquetas <article>*/
+    color:chocolate;
+}
+
+a:link { /*referencia a los hipervículos por defecto*/
+    color: blueviolet;
+}
+
+a:visited { /*referencia a los hipervículos que ya han visitados*/
+    color: gray;
+}
+
+a:hover { /*referencia a los hipervículos cuando se les pasa el ratón por encima*/
+    color: yellow;
+}
+
+a:active { /*referencia a los hipervículos cuando se pincha en ellos*/
+    color: red;
+}
+
+.post { /*referencia a la clase "post"*/
+    margin-left: 20px; /*agrega espacio en el lado izquierdo del elemento*/
+}
